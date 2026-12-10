@@ -31,9 +31,11 @@
 #' @family R-squared Functions
 #' @keywords strRegression rsq internal
 #' @noRd
-.RSqBarofVechSigma <- function(vechsigmacap,
-                               k,
-                               n) {
+.RSqBarofVechSigma <- function(
+  vechsigmacap,
+  k,
+  n
+) {
   1 - (
     1 - .RSqofVechSigma(
       vechsigmacap = vechsigmacap,

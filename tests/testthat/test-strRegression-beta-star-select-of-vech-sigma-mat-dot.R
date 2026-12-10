@@ -1,8 +1,7 @@
 ## ---- test-strRegression-beta-star-select-of-vech-sigma-mat-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(
@@ -18,15 +17,19 @@ lapply(
           std_y = FALSE,
           std_x = c(TRUE, FALSE)
         )
-        expected <- t(x = apply(X = betastar, MARGIN = 1, FUN = function(b) {
-          strRegression:::.BetaStarSelect(
-            betastar = b,
-            sigmay = sqrt(x = 0.89),
-            sigmax = c(1, sqrt(x = 2)),
-            std_y = FALSE,
-            std_x = c(TRUE, FALSE)
-          )
-        }))
+        expected <- t(x = apply(
+          X = betastar,
+          MARGIN = 1,
+          FUN = function(b) {
+            strRegression:::.BetaStarSelect(
+              betastar = b,
+              sigmay = sqrt(x = 0.89),
+              sigmax = c(1, sqrt(x = 2)),
+              std_y = FALSE,
+              std_x = c(TRUE, FALSE)
+            )
+          }
+        ))
         testthat::expect_equal(
           object = unname(obj = out),
           expected = unname(obj = expected)

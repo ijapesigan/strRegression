@@ -1,8 +1,7 @@
 ## ---- test-strRegression-r-sq-of-theta-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(

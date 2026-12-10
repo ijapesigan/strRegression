@@ -26,9 +26,11 @@
 #' @family Derivatives Functions
 #' @keywords strRegression derivatives internal
 #' @noRd
-.JacRSqRSqBarWRTVechSigma <- function(x,
-                                      k,
-                                      n) {
+.JacRSqRSqBarWRTVechSigma <- function(
+  x,
+  k,
+  n
+) {
   numDeriv::jacobian(
     func = .RSqRSqBarofVechSigma,
     x = x,

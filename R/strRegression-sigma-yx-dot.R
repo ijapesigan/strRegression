@@ -24,8 +24,10 @@
 #' @family Moments Functions
 #' @keywords strRegression moments internal
 #' @noRd
-.SigmaYX <- function(beta,
-                     sigmacapx) {
+.SigmaYX <- function(
+  beta,
+  sigmacapx
+) {
   .Vec(
     x = crossprod(
       x = beta,

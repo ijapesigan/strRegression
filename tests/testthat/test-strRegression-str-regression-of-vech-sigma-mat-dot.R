@@ -1,8 +1,7 @@
 ## ---- test-strRegression-str-regression-of-vech-sigma-mat-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     # compiled code is not available when the R scripts are only sourced
     message(text)

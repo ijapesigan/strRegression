@@ -1,8 +1,7 @@
 ## ---- test-strRegression-jac-beta-star-wrt-vech-sigma-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(
@@ -17,9 +16,12 @@ lapply(
           p = 2,
           k = 3
         )
-        num <- numDeriv::jacobian(func = function(v) {
-          strRegression:::.BetaStarofVechSigma(vechsigmacap = v, k = 3)
-        }, x = f$vechsigmacap)
+        num <- numDeriv::jacobian(
+          func = function(v) {
+            strRegression:::.BetaStarofVechSigma(vechsigmacap = v, k = 3)
+          },
+          x = f$vechsigmacap
+        )
         testthat::expect_equal(object = dim(x = jcap), expected = c(2, 6))
         testthat::expect_equal(
           object = unname(obj = jcap),
@@ -39,9 +41,12 @@ lapply(
           p = 1,
           k = 2
         )
-        num1 <- numDeriv::jacobian(func = function(v) {
-          strRegression:::.BetaStarofVechSigma(vechsigmacap = v, k = 2)
-        }, x = sigmacap1[lower.tri(x = sigmacap1, diag = TRUE)])
+        num1 <- numDeriv::jacobian(
+          func = function(v) {
+            strRegression:::.BetaStarofVechSigma(vechsigmacap = v, k = 2)
+          },
+          x = sigmacap1[lower.tri(x = sigmacap1, diag = TRUE)]
+        )
         testthat::expect_equal(
           object = unname(obj = jcap1),
           expected = unname(obj = num1),

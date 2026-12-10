@@ -23,9 +23,11 @@
 #' @family Error Variance Functions
 #' @keywords strRegression variance internal
 #' @noRd
-.SigmaSq <- function(beta,
-                     sigmaysq,
-                     sigmacapx) {
+.SigmaSq <- function(
+  beta,
+  sigmaysq,
+  sigmacapx
+) {
   .Vec(
     x = sigmaysq - crossprod(
       x = beta,

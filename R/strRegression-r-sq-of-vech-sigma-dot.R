@@ -25,8 +25,10 @@
 #' @family R-squared Functions
 #' @keywords strRegression rsq internal
 #' @noRd
-.RSqofVechSigma <- function(vechsigmacap,
-                            k) {
+.RSqofVechSigma <- function(
+  vechsigmacap,
+  k
+) {
   .RSqofSigma(
     sigmacap = .SymofVech(
       x = vechsigmacap,

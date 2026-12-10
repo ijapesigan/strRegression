@@ -32,9 +32,11 @@
 #' @family Moments Functions
 #' @keywords strRegression moments internal
 #' @noRd
-.SigmaofTheta <- function(beta,
-                          sigmasq,
-                          sigmacapx) {
+.SigmaofTheta <- function(
+  beta,
+  sigmasq,
+  sigmacapx
+) {
   sigmaysq <- .SigmaYSq(
     beta = beta,
     sigmasq = sigmasq,

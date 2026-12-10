@@ -22,8 +22,10 @@
 #' @family Semipartial Correlation Functions
 #' @keywords strRegression spcor internal
 #' @noRd
-.SPCor2 <- function(betastar,
-                    sigmacapx) {
+.SPCor2 <- function(
+  betastar,
+  sigmacapx
+) {
   p <- dim(x = sigmacapx)[1]
   idx <- seq_len(length.out = p)
   rsq <- rep(x = 0.0, times = p)

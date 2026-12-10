@@ -1,8 +1,7 @@
 ## ---- test-strRegression-jac-s-cor-wrt-theta-star-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(
@@ -10,10 +9,13 @@ lapply(
       code = {
         for (p in 1:3) {
           jj <- .JacFixture(p = p)
-          num <- numDeriv::jacobian(func = function(t) {
-            r <- .RhoFromTheta(t = t, p = p)
-            r$betastar / sqrt(x = diag(x = solve(a = r$rhocapx)))
-          }, x = jj$theta)
+          num <- numDeriv::jacobian(
+            func = function(t) {
+              r <- .RhoFromTheta(t = t, p = p)
+              r$betastar / sqrt(x = diag(x = solve(a = r$rhocapx)))
+            },
+            x = jj$theta
+          )
           out <- strRegression:::.JacSCorWRTThetaStar(
             betastar = jj$betastar,
             rhocapx = jj$rhocapx
