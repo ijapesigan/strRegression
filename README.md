@@ -1,7 +1,7 @@
 strRegression
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-10 17:07:47
+2026-12-10 19:22:38
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
