@@ -29,8 +29,10 @@
 #' @family R-squared Functions
 #' @keywords strRegression rsq internal
 #' @noRd
-.RSqofTheta <- function(theta,
-                        k) {
+.RSqofTheta <- function(
+  theta,
+  k
+) {
   p <- k - 1
   sigmacap <- matrix(
     data = 0.0,

@@ -65,10 +65,12 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStarofThetaVec <- function(theta,
-                                q,
-                                p,
-                                k) {
+.BetaStarofThetaVec <- function(
+  theta,
+  q,
+  p,
+  k
+) {
   beta <- theta[1:p]
   sigmasq <- theta[k]
   sigmacapx <- matrix(

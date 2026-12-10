@@ -1,8 +1,7 @@
 ## ---- test-strRegression-jac-r-sq-r-sq-bar-wrt-vech-sigma-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(
@@ -14,9 +13,12 @@ lapply(
           k = 3,
           n = 100
         )
-        num <- numDeriv::jacobian(func = function(v) {
-          strRegression:::.RSqofVechSigma(vechsigmacap = v, k = 3)
-        }, x = f$vechsigmacap)
+        num <- numDeriv::jacobian(
+          func = function(v) {
+            strRegression:::.RSqofVechSigma(vechsigmacap = v, k = 3)
+          },
+          x = f$vechsigmacap
+        )
         testthat::expect_equal(object = dim(x = out), expected = c(2, 6))
         testthat::expect_equal(
           object = out[1, ],

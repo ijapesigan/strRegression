@@ -42,9 +42,11 @@
 #' @family Moments Functions
 #' @keywords strRegression moments internal
 #' @noRd
-.SigmaYSq <- function(beta,
-                      sigmasq,
-                      sigmacapx) {
+.SigmaYSq <- function(
+  beta,
+  sigmasq,
+  sigmacapx
+) {
   .Vec(
     x = sigmasq + crossprod(
       x = beta,

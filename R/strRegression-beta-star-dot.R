@@ -32,9 +32,11 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStar <- function(beta,
-                      sigmay,
-                      sigmax) {
+.BetaStar <- function(
+  beta,
+  sigmay,
+  sigmax
+) {
   .Vec(
     x = (
       sigmax / sigmay

@@ -20,9 +20,11 @@
 #' @family Mean Functions
 #' @keywords strRegression mu internal
 #' @noRd
-.MuY <- function(beta0,
-                 beta,
-                 mux) {
+.MuY <- function(
+  beta0,
+  beta,
+  mux
+) {
   .Vec(
     x = beta0 + crossprod(
       x = beta,

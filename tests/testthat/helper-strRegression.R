@@ -72,8 +72,10 @@
 }
 
 # The inverse of .JacFixture(): split the standardized parameters.
-.RhoFromTheta <- function(t,
-                          p) {
+.RhoFromTheta <- function(
+  t,
+  p
+) {
   rhocapx <- diag(x = p)
   if (p > 1) {
     rhocapx[lower.tri(x = rhocapx)] <- t[(2 * p + 2):length(x = t)]

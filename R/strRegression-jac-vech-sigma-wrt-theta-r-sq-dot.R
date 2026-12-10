@@ -34,11 +34,13 @@
 #' @family Derivatives Functions
 #' @keywords strRegression derivatives internal
 #' @noRd
-.JacVechSigmaWRTThetaRSq <- function(beta,
-                                     sigmacapx,
-                                     rsq,
-                                     k,
-                                     p) {
+.JacVechSigmaWRTThetaRSq <- function(
+  beta,
+  sigmacapx,
+  rsq,
+  k,
+  p
+) {
   ks <- k * (k + 1) / 2
   ps <- p * (p + 1) / 2
   zp <- matrix(

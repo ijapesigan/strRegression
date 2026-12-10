@@ -26,8 +26,10 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStarofVechSigma <- function(vechsigmacap,
-                                 k) {
+.BetaStarofVechSigma <- function(
+  vechsigmacap,
+  k
+) {
   sigmacap <- .SymofVech(
     x = vechsigmacap,
     k = k

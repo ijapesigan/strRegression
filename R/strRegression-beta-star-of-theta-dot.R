@@ -69,9 +69,11 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStarofTheta <- function(beta,
-                             sigmasq,
-                             sigmacapx) {
+.BetaStarofTheta <- function(
+  beta,
+  sigmasq,
+  sigmacapx
+) {
   .Vec(
     x = (
       sqrt(

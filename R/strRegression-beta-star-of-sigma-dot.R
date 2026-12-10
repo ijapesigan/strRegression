@@ -68,9 +68,11 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStarofSigma <- function(sigmacap,
-                             q,
-                             k) {
+.BetaStarofSigma <- function(
+  sigmacap,
+  q,
+  k
+) {
   .BetaStarofRho(
     rhocap = .RhoofSigma(
       x = sigmacap,

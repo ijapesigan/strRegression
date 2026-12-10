@@ -16,8 +16,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.StdXIndex <- function(std_x,
-                       xnames) {
+.StdXIndex <- function(
+  std_x,
+  xnames
+) {
   if (is.null(x = std_x)) {
     out <- rep(x = TRUE, times = length(x = xnames))
   } else {

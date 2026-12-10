@@ -53,8 +53,10 @@
 #' @family Slopes Functions
 #' @keywords strRegression slopes internal
 #' @noRd
-.BetaofSigma <- function(sigmacap,
-                         k) {
+.BetaofSigma <- function(
+  sigmacap,
+  k
+) {
   .Vec(
     x = solve(
       a = sigmacap[
